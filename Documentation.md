@@ -44,7 +44,7 @@ Socialite.NET handles all these tasks with a clean, expressive API, allowing you
 
 ### Prerequisites
 
-- .NET 9.0 or higher
+- .NET 8.0 or higher
 - ASP.NET Core project
 
 ### Package Installation
