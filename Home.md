@@ -5,16 +5,16 @@ Welcome to the SocialiteNET documentation. This wiki contains comprehensive info
 
 ## Table of Contents
 
- [Introduction](#introduction)
- [Installation](#installation)
- [Configuration](#configuration)
- [Basic Usage](#basic-usage)
- [Advanced Usage](#advanced-usage)
- [Providers](#providers)
- [Customization](#customization)
- [Examples](#examples)
- [Troubleshooting](#troubleshooting)
- [Contributing](#contributing)
+ - [Introduction](#introduction)
+ - [Installation](#installation)
+ - [Configuration](#configuration)
+ - [Basic Usage](#basic-usage)
+ - [Advanced Usage](#advanced-usage)
+ - [Providers](#providers)
+ - [Customization](#customization)
+ - [Examples](#examples)
+ - [Troubleshooting](#troubleshooting)
+ - [Contributing](#contributing)
 
 ## Introduction
 
