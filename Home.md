@@ -5,41 +5,21 @@ Welcome to the SocialiteNET documentation. This wiki contains comprehensive info
 
 ## Table of Contents
 
-1. [Introduction](#introduction)
-2. [Installation](#installation)
-3. [Configuration](#configuration)
-4. [Basic Usage](#basic-usage)
-5. [Advanced Usage](#advanced-usage)
-6. [Providers](#providers)
-7. [Customization](#customization)
-8. [Examples](#examples)
-9. [Troubleshooting](#troubleshooting)
-10. [Contributing](#contributing)
+ [Introduction](#introduction)
+ [Installation](#installation)
+ [Configuration](#configuration)
+ [Basic Usage](#basic-usage)
+ [Advanced Usage](#advanced-usage)
+ [Providers](#providers)
+ [Customization](#customization)
+ [Examples](#examples)
+ [Troubleshooting](#troubleshooting)
+ [Contributing](#contributing)
 
 ## Introduction
 
-SocialiteNET is an OAuth authentication wrapper for ASP.NET Core, inspired by Laravel Socialite. It provides a clean, fluent API to handle the complex OAuth authentication process with minimal boilerplate code.
+SocialiteNET is an OAuth authentication wrapper for ASP.NET Core. It provides a clean, fluent API to handle the complex OAuth authentication process with minimal boilerplate code.
 
-### Why SocialiteNET?
-
-OAuth authentication can be complex, with many moving parts:
-- Authorization request generation
-- State parameter validation
-- Token retrieval and storage
-- User profile retrieval
-- Scope management
-- Token refreshing
-
-SocialiteNET handles all these tasks with a clean, expressive API, allowing you to implement social login with minimal effort.
-
-### Key Features
-
-- **Fluent API**: Chain methods to build requests exactly as needed
-- **Security Best Practices**: Built-in support for state validation and PKCE
-- **Extensible Architecture**: Easily add custom providers
-- **Multiple Provider Support**: Ready-to-use implementations for popular OAuth providers
-- **Stateless Mode**: Support for both traditional web apps and APIs
-- **Robust Error Handling**: Clear exceptions with meaningful messages
 
 ## Installation
 
@@ -54,19 +34,6 @@ Install the SocialiteNET package using the .NET CLI:
 
 ```bash
 dotnet add package SocialiteNET
-```
-
-Or via the Package Manager Console:
-
-```powershell
-Install-Package SocialiteNET
-```
-
-For provider-specific packages:
-
-```bash
-dotnet add package SocialiteNET.Providers.Google
-# Additional providers as they become available
 ```
 
 ## Configuration
