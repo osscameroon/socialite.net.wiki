@@ -1,7 +1,7 @@
 
-# Socialite.NET Documentation
+# SocialiteNET Documentation
 
-Welcome to the Socialite.NET documentation. This wiki contains comprehensive information about the library, its features, and how to use it effectively in your ASP.NET Core applications.
+Welcome to the SocialiteNET documentation. This wiki contains comprehensive information about the library, its features, and how to use it effectively in your ASP.NET Core applications.
 
 ## Table of Contents
 
@@ -18,9 +18,9 @@ Welcome to the Socialite.NET documentation. This wiki contains comprehensive inf
 
 ## Introduction
 
-Socialite.NET is an OAuth authentication wrapper for ASP.NET Core, inspired by Laravel Socialite. It provides a clean, fluent API to handle the complex OAuth authentication process with minimal boilerplate code.
+SocialiteNET is an OAuth authentication wrapper for ASP.NET Core, inspired by Laravel Socialite. It provides a clean, fluent API to handle the complex OAuth authentication process with minimal boilerplate code.
 
-### Why Socialite.NET?
+### Why SocialiteNET?
 
 OAuth authentication can be complex, with many moving parts:
 - Authorization request generation
@@ -30,7 +30,7 @@ OAuth authentication can be complex, with many moving parts:
 - Scope management
 - Token refreshing
 
-Socialite.NET handles all these tasks with a clean, expressive API, allowing you to implement social login with minimal effort.
+SocialiteNET handles all these tasks with a clean, expressive API, allowing you to implement social login with minimal effort.
 
 ### Key Features
 
@@ -50,22 +50,22 @@ Socialite.NET handles all these tasks with a clean, expressive API, allowing you
 
 ### Package Installation
 
-Install the Socialite.NET package using the .NET CLI:
+Install the SocialiteNET package using the .NET CLI:
 
 ```bash
-dotnet add package Socialite.NET
+dotnet add package SocialiteNET
 ```
 
 Or via the Package Manager Console:
 
 ```powershell
-Install-Package Socialite.NET
+Install-Package SocialiteNET
 ```
 
 For provider-specific packages:
 
 ```bash
-dotnet add package Socialite.NET.Providers.Google
+dotnet add package SocialiteNET.Providers.Google
 # Additional providers as they become available
 ```
 
@@ -76,7 +76,7 @@ dotnet add package Socialite.NET.Providers.Google
 First, register Socialite services in your `Program.cs` or `Startup.cs` file:
 
 ```csharp
-using Socialite.NET;
+using SocialiteNET;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -151,7 +151,7 @@ The typical OAuth flow involves two routes:
 
 ```csharp
 using Microsoft.AspNetCore.Mvc;
-using Socialite.NET.Abstractions;
+using SocialiteNET.Abstractions;
 
 public class AuthController : Controller
 {
@@ -326,11 +326,11 @@ string redirectUrl = await provider.RedirectAsync(HttpContext);
 
 ### Available Providers
 
-Currently, Socialite.NET supports:
+Currently, SocialiteNET supports:
 
 - **Google**
-  - Default scopes: `openid`, `profile`, `email`
-  - Documentation: [Google OAuth 2.0](https://developers.google.com/identity/protocols/oauth2)
+    - Default scopes: `openid`, `profile`, `email`
+    - Documentation: [Google OAuth 2.0](https://developers.google.com/identity/protocols/oauth2)
 
 ### Upcoming Providers
 
@@ -350,10 +350,10 @@ We plan to add support for the following providers:
 
 - Default scopes include `openid`, `profile`, and `email`
 - Map of user fields:
-  - `Id` ← `sub`
-  - `Name` ← `name`
-  - `Email` ← `email`
-  - `Avatar` ← `picture`
+    - `Id` ← `sub`
+    - `Name` ← `name`
+    - `Email` ← `email`
+    - `Avatar` ← `picture`
 
 ## Customization
 
