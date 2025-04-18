@@ -299,17 +299,21 @@ Currently, SocialiteNET supports:
     - Default scopes: `openid`, `profile`, `email`
     - Documentation: [Google OAuth 2.0](https://developers.google.com/identity/protocols/oauth2)
 
+- **GitHub**
+    - Default scopes: `openid`, `profile`, `email`
+    - Documentation: [GitHub OAuth Apps](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps)
+
+
+
 ### Upcoming Providers
 
 We plan to add support for the following providers:
 
-- GitHub
 - Facebook
 - Twitter/X
 - LinkedIn
 - Microsoft
 - Slack
-- And more...
 
 ### Provider-Specific Notes
 
